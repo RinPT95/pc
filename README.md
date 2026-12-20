@@ -1,4 +1,4 @@
-# RinPC-Audit — Lệnh Chạy Trực Tiếp Rút Gọn
+# Hệ Thống Kiểm Tra, Nghiệm Thu & Bảo Mật Máy Tính — Lệnh Chạy Rút Gọn
 
 > **Bản quyền:** `Copyright © - Tiến Phạm - BQLDA ĐTXD Công trình Nông Nghiệp TP Đồng Nai`
 

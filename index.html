@@ -1,1 +1,1 @@
-[Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12; & ([scriptblock]::Create((irm 'https://raw.githubusercontent.com/RinPT95/RinPC-Audit/main/RinPC-Audit.ps1')))
+[Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12; try { [Console]::OutputEncoding=[Text.Encoding]::UTF8 } catch {}; & ([scriptblock]::Create((irm ('https://raw.githubusercontent.com/RinPT95/RinPC-Audit/main/RinPC-Audit.ps1?t=' + [DateTime]::UtcNow.Ticks))))
