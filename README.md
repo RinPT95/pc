@@ -2,7 +2,7 @@
 
 > **Bản quyền:** `Copyright © - Tiến Phạm - BQLDA ĐTXD Công trình Nông Nghiệp TP Đồng Nai`
 
-Chạy **1 lệnh ngắn gọn duy nhất** dưới đây để mở ngay **Menu đầy đủ các chức năng `[1]..[8]`** (Kiểm tra Phần cứng, CPU/Mainboard/RAM, Ổ cứng/GPU/Ngoại vi, Bản quyền phần mềm, Quét Virus/Hack Tools và Xuất biên bản Word `.docx`):
+Chạy **1 lệnh ngắn gọn duy nhất** dưới đây để mở ngay **Menu đầy đủ các chức năng `[1]..[9]`** (Kiểm tra Phần cứng, CPU/Mainboard/RAM, Ổ cứng/GPU/Ngoại vi, Bản quyền phần mềm, Quét Virus/Hack Tools, Xuất biên bản Word `.docx` và Gỡ cài đặt sạch phần mềm):
 
 ### 1. Trên PowerShell:
 ```powershell
